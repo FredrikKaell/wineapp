@@ -1,0 +1,18 @@
+.review-card {
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 95vw;
+    display: grid;
+    margin: 5px;
+    padding: 5px;
+    background-color: rgb(253, 253, 206);
+}
+
+.review-author {
+    font-size: small;
+}
+
+.review-region {
+    font-size: small;
+    font-style: italic;
+}

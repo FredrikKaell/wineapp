@@ -1,0 +1,15 @@
+.detail-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.info-label {
+    margin-top: 10px;
+    text-decoration: underline;
+}
+
+.info-label .emoji {
+    text-decoration: none;
+}

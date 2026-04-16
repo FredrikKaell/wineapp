@@ -1,0 +1,10 @@
+.grape-container {
+    width: 95vw;
+    display: grid;
+    border: 1px solid black;
+    grid-template-columns: 1fr 1fr;
+    overflow: auto;
+    height: 200px;
+    border-radius: 10px;
+    text-align: left;
+}
